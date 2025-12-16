@@ -1,0 +1,7 @@
+print("Hello, buddy how are you?")
+print("Hello, buddy how are you?")
+print("Hello, buddy how are you?")
+print("Hello, buddy how are you?")
+print("Hello, buddy how are you?")
+print("Hello, buddy how are you?")
+print("Hello, buddy how are you?")
